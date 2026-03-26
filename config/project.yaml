@@ -1,0 +1,14 @@
+project_name: "seismic_tomography"
+study_region:
+  min_lat: null
+  max_lat: null
+  min_lon: null
+  max_lon: null
+paths:
+  archive_dir: "archive"
+  results_dir: "results"
+  metadata_dir: "archive/metadata"
+  continuous_waveforms_dir: "archive/continuous"
+  event_waveforms_dir: "archive/events"
+logging:
+  level: "INFO"

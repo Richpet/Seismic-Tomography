@@ -1,0 +1,25 @@
+workflow: "ambient_noise"
+time_window:
+  start: "YYYY-MM-DD"
+  end: "YYYY-MM-DD"
+waveform:
+  channel_codes: ["BHZ", "HHZ", "LHZ"]
+  sampling_rate_hz: 1.0
+preprocessing:
+  remove_response: true
+  detrend: true
+  taper: true
+  whitening: true
+  temporal_normalization: "one_bit"
+  bandpass_hz: [0.01, 0.2]
+correlation:
+  window_length_seconds: 3600
+  overlap_fraction: 0.5
+  stack_unit: "day"
+measurement:
+  periods_seconds: [5, 10, 20, 30, 40]
+  min_snr: 5.0
+inversion:
+  grid_spacing_deg: 0.25
+  damping: 0.1
+  smoothing: 0.2

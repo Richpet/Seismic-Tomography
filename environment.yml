@@ -1,0 +1,14 @@
+name: seis-tomo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - obspy
+  - jupyter
+  - pip
+  - pip:
+      - seislib
